@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Wesam Sabih 👋
 
-<!--
-**wesam2003w/wesam2003w** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 Computer Programming Graduate
+- 📍 Based in Türkiye
+- 🌱 Currently studying Food Technology
+- 💻 Front-End Developer
+- 🚀 Passionate about Web Development and Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Git & GitHub
+
+---
+
+## 🚀 Featured Project
+
+### UNBOT Landing Page
+
+Modern responsive landing page built using HTML, CSS and JavaScript.
+
+🔗 Live Demo:
+https://wesam2003w.github.io/unbot-landing-page/
+
+📂 Repository:
+https://github.com/wesam2003w/unbot-landing-page
+
+---
+
+## 📫 Contact
+
+GitHub:
+https://github.com/wesam2003w
+
+Website:
+https://wesam2003w.github.io/unbot-landing-page/
+
+---
+
+⭐ Thanks for visiting my profile!
