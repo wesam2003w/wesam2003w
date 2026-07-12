@@ -1,40 +1,57 @@
 # Hi, I'm Wesam Sabih 👋
 
-## 💻 About Me
+## 🚀 About Me
 
-- 🎓 Computer Programming Graduate
-- 📍 Based in Türkiye
-- 🌱 Currently studying Food Technology
-- 💻 Front-End Developer
-- 🚀 Passionate about Web Development and Cybersecurity
+🎓 Computer Programming Graduate
+
+🎓 Currently studying Food Technology
+
+💻 Front-End Developer
+
+🔐 Interested in Cybersecurity
+
+🌍 Based in Türkiye
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
 - HTML5
 - CSS3
 - JavaScript
 - Python
 - Git & GitHub
+- Responsive Web Design
+- AI Tools
 
 ---
 
-## 🚀 Featured Project
+## 📌 Featured Project
 
-### UNBOT Landing Page
+### 🌐 UNBOT Landing Page
 
-Modern responsive landing page built using HTML, CSS and JavaScript.
+A modern and responsive landing page built with HTML, CSS and JavaScript to showcase my front-end development skills.
 
-🔗 Live Demo:
+🔗 **Live Demo**
+
 https://wesam2003w.github.io/unbot-landing-page/
 
-📂 Repository:
+📂 **Repository**
+
 https://github.com/wesam2003w/unbot-landing-page
 
 ---
 
-## 📫 Contact
+## 🎯 Current Goals
+
+- Build professional web applications
+- Improve JavaScript and Python skills
+- Learn modern web technologies
+- Build a strong software engineering portfolio
+
+---
+
+## 📫 Connect with Me
 
 GitHub:
 https://github.com/wesam2003w
